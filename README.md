@@ -2,6 +2,8 @@
 
 # Bosco Labs data: MCP server
 
+[![Bosco-Labs/bosco-labs-data-mcp MCP server](https://glama.ai/mcp/servers/Bosco-Labs/bosco-labs-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Bosco-Labs/bosco-labs-data-mcp)
+
 This repository is the source of a stdio MCP server, written in Python on the official
 [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk). The whole implementation
 is [`bosco_mcp.py`](bosco_mcp.py): 9 read-only tools that give AI agents official-source data,
